@@ -1,0 +1,27 @@
+{
+  "groups": [
+    {
+      "name": "Hemoglobin α",
+      "fasta": "HBA.fasta",
+      "threshold": 95,
+      "pdb": "1A3N.pdb",
+      "chain": "A"
+    },
+    {
+      "name": "Hemoglobin β",
+      "fasta": "HBB.fasta",
+      "threshold": 95,
+      "pdb": "1A3N.pdb",
+      "chain": "B"
+    },
+    {
+      "name": "Myoglobin",
+      "fasta": "MB.fasta",
+      "threshold": 95,
+      "pdb": "3RGK.pdb"
+    }
+  ],
+  "cross_alignment": "all.fasta",
+  "cross_threshold": 95,
+  "output": "globins.svg"
+}
