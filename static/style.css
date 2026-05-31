@@ -742,11 +742,16 @@ select:focus {
     margin-bottom: 8px;
 }
 
-.about-page code {
+.about-page code{
     background: #f0f0f0;
     padding: 2px 6px;
     border-radius: 3px;
     font-size: 13px;
+}
+
+code.code-block {
+    display: block;
+    white-space: pre-wrap;
 }
 
 .about-back {
